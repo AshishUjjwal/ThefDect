@@ -1,0 +1,35 @@
+Exception in thread Thread-2 (Display):
+Traceback (most recent call last):
+  File "C:\Python313\Lib\threading.py", line 1041, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Python313\Lib\threading.py", line 992, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashis\Desktop\Theft Det\Shoplifting\Live_demo_Shoplifting.py", line 107, in Display
+    Pred()
+    ~~~~^^
+  File "C:\Users\ashis\Desktop\Theft Det\Shoplifting\Live_demo_Shoplifting.py", line 129, in Pred
+    reports = shoplifting_SYS.run_Shoplifting_frames_check_live_demo_2_version(Frame_set, Frame_INDEX)
+  File "C:\Users\ashis\Desktop\Theft Det\Shoplifting\data_pip_shoplifting.py", line 820, in run_Shoplifting_frames_check_live_demo_2_version
+    reports = self.run_ShopLifting_frames_check(f_set, Shoplifting_flag)
+  File "C:\Users\ashis\Desktop\Theft Det\Shoplifting\data_pip_shoplifting.py", line 649, in run_ShopLifting_frames_check
+    shopLifting_pred = self.ShopLifting_frame_prediction(RES_TO_PREDICT)
+  File "C:\Users\ashis\Desktop\Theft Det\Shoplifting\data_pip_shoplifting.py", line 571, in ShopLifting_frame_prediction
+    predictions = self.shoplifting_model.predict(frame_pred)
+  File "C:\Users\ashis\Desktop\Theft Det\venv\Lib\site-packages\keras\src\utils\traceback_utils.py", line 122, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\ashis\Desktop\Theft Det\Shoplifting\Shoplifting_net.py", line 46, in data_layer
+    return tf.gather(input, tf.range(0, 64, stride), axis=1)
+           ^^
+NameError: Exception encountered when calling Lambda.call().
+
+[1mname 'tf' is not defined[0m
+
+Arguments received by Lambda.call():
+  • inputs=tf.Tensor(shape=(1, 64, 224, 224, 3), dtype=float32)
+  • mask=None
+  • training=False
+Start Displaying
+True
+[+][+] Loaded Shoplifting model and weights
